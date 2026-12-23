@@ -405,3 +405,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .footer-grid{ grid-template-columns:1fr; }
   .footer-bottom{ flex-direction:column; align-items:flex-start; }
 }
+
+/* About page: check lists and export note */
+.check-list{ list-style:none; padding:0; margin:14px 0 0; }
+.check-list li{ position:relative; padding-left:26px; margin-bottom:10px; color:var(--text-soft); font-size:0.95rem; }
+.check-list li::before{ content:""; position:absolute; left:0; top:0.45em; width:12px; height:7px; border-left:2px solid var(--bamboo); border-bottom:2px solid var(--bamboo); transform:rotate(-45deg); }
+.check-list-dark li{ color:var(--text-light-dim); }
+.check-list-dark li::before{ border-color:var(--turmeric); }
+.export-note{ margin-top:36px; padding-top:20px; border-top:1px solid var(--line-dark); font-size:0.88rem; color:var(--text-light-dim); }
